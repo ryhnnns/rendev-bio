@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><title>Mengalihkan…</title>
+<script>
+var links = {
+  "/renbot": "https://wa.me/6281515322718?text=.menu",
+  "/bot": "https://wa.me/6281515322718?text=.menu",
+  "/porto": "https://renwangsaff.web.id",
+  "/github": "https://github.com/Raihanlimit",
+  "/tiktok": "https://tiktok.com/@ryhnnns",
+  "/ig": "https://instagram.com/ryhnnns",
+  "/fb": "https://www.facebook.com/ryzetra/",
+  "/upload": "https://rentenan.loc.cc"
+};
+var target = links[location.pathname.replace(/\/+$/, "")];
+if (target) location.replace(target);
+else document.addEventListener("DOMContentLoaded", function () {
+  document.body.innerHTML = '<p style="font-family:sans-serif;text-align:center;margin-top:20vh">Halaman tidak ditemukan. <a href="/">Kembali ke rendev.devs.dev</a></p>';
+});
+</script></head><body></body></html>
